@@ -1,0 +1,25 @@
+
+
+# Python / Django specific
+__pycache__/
+*.pyc
+*.egg-info
+.env # Если вы используете переменные окружения в .env файле
+venv_backend/ # Игнорируем наше виртуальное окружение
+db.sqlite3 # Игнорируем файл SQLite базы данных
+media/ # Если у вас будут загружаемые пользователем медиафайлы
+static_cdn/ # Если вы собираете статические файлы для продакшена
+*.log
+
+# Node / React specific
+budget_frontend/node_modules/ # Игнорируем зависимости React
+budget_frontend/build/ # Игнорируем папку сборки React для продакшена
+budget_frontend/.env # Если вы используете переменные окружения в React
+budget_frontend/package-lock.json # Часто игнорируется, если вы используете yarn.lock, или оставляется
+
+# IDE specific (например, для VS Code)
+.vscode/ # Можно игнорировать, если не хотите делиться настройками редактора
+.DS_Store # macOS specific
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
