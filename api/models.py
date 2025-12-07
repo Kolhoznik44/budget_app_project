@@ -1,4 +1,4 @@
-
+# models.py
 from django.db import models
 from django.conf import settings # Используем settings для доступа к AUTH_USER_MODEL
 
